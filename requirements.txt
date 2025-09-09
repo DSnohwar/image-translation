@@ -1,0 +1,8 @@
+easyocr==1.7.1
+opencv-python==4.10.0.84
+numpy>=1.21,<3
+python-dotenv
+Pillow
+requests
+# google-generativeai is optional; install when using Gemini translation
+google-genai
